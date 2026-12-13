@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.spec
+backups/
+assets/app.ico
+.venv/
+venv/
+*.log
